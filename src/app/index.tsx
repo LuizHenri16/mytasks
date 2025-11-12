@@ -97,6 +97,7 @@ export default function TodoList() {
             <View style={Styles.bottomBar}>
                 <IconButton name="plus" type="font-awesome" onPress={() => { setModalIsOpen(true) }} />
             </View>
+            
             <TaskModal isOpen={modalOpen}>
                 <View style={Styles.taskForm}>
                     <Text style={Styles.subtitle}>Descrição da tarefa</Text>

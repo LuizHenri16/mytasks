@@ -29,14 +29,13 @@ export const styles = StyleSheet.create(
 
         bottomBar: {
             width: "100%",
-            position: "fixed",
-            zIndex:10,
-            bottom: 0,
-            padding: 14,
+            position: "absolute",
+            zIndex: 10,
+            bottom: 24,
+            padding: 12,
             alignItems: "center",
             borderTopWidth: 1,
             borderTopColor: "#D0D0D0",
-            backgroundColor: "#fff",
         },
 
         tasksList: {
@@ -52,7 +51,7 @@ export const styles = StyleSheet.create(
             backgroundColor: "#F0F0F0",
             borderWidth: 1,
             borderColor: "#000",
-            borderRadius:20,
+            borderRadius: 20,
 
             paddingVertical: 18,
             paddingHorizontal: 24
@@ -65,7 +64,7 @@ export const styles = StyleSheet.create(
         },
 
         cancelarButton: {
-            
+
             paddingVertical: 6,
             paddingHorizontal: 24,
 
